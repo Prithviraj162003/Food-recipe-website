@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Paneer Butter Masala",
+    "imageUrl": "https://images.pexels.com/photos/9951512/pexels-photo-9951512.jpeg",
+    "description": "Creamy paneer curry",
+    "isPublished": true
+  },
+  {
+    "title": "Hyderabadi Biryani",
+    "imageUrl": "https://images.unsplash.com/photo-1603898037225-2b7b3674d9d1?auto=format&fit=crop&w=800&q=80",
+    "description": "Fragrant biryani with spices",
+    "isPublished": true
+  },
+  {
+    "title": "Margherita Pizza",
+    "imageUrl": "https://images.unsplash.com/photo-1548365328-76bc3997d9ea?auto=format&fit=crop&w=800&q=80",
+    "description": "Classic cheese pizza",
+    "isPublished": false
+  },
+  {
+    "title": "Sushi Platter",
+    "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=800&q=80",
+    "description": "Assorted sushi rolls",
+    "isPublished": false
+  },
+  {
+    "title": "Chicken Tikka Masala",
+    "imageUrl": "https://images.unsplash.com/photo-1598514982846-63fb41b1e08b?auto=format&fit=crop&w=800&q=80",
+    "description": "Grilled chicken in spicy sauce",
+    "isPublished": true
+  },
+  {
+    "title": "Masala Dosa",
+    "imageUrl": "https://images.unsplash.com/photo-1630851840636-7a3d51a3aaee?auto=format&fit=crop&w=800&q=80",
+    "description": "Crispy dosa with potato filling",
+    "isPublished": true
+  },
+  {
+    "title": "Butter Naan",
+    "imageUrl": "https://images.unsplash.com/photo-1627308595183-2fc3c1c61dfd?auto=format&fit=crop&w=800&q=80",
+    "description": "Soft buttery naan bread",
+    "isPublished": true
+  },
+  {
+    "title": "Gulab Jamun",
+    "imageUrl": "https://images.unsplash.com/photo-1635321613540-2872e12e0c43?auto=format&fit=crop&w=800&q=80",
+    "description": "Milk-based sweet dessert",
+    "isPublished": true
+  },
+  {
+    "title": "Chole Bhature",
+    "imageUrl": "https://images.unsplash.com/photo-1617196034803-0c0265d7dcde?auto=format&fit=crop&w=800&q=80",
+    "description": "Spicy chickpeas with fried bread",
+    "isPublished": true
+  },
+  {
+    "title": "Chocolate Cake",
+    "imageUrl": "https://images.unsplash.com/photo-1589307004391-ff8dc5ed3971?auto=format&fit=crop&w=800&q=80",
+    "description": "Dark chocolate layered cake",
+    "isPublished": true
+  }
+]
